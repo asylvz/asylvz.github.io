@@ -23,14 +23,14 @@ Inflammatory Effect (TÜBİTAK-1001, PI: Dr. Kivanc Bilecen)
 
 <h4>Unpublished preprints:</h4>
 
-- <a href="https://www.biorxiv.org/content/10.1101/2024.12.10.627813v1.abstract"><strong>gaftools: a toolkit for analyzing and manipulating pangenome alignments</strong></a> Samarendra Pani, Fawaz Dabbaghie, Tobias Marschall, <strong><em>Arda Söylev</em></strong>. bioRxiv (2024): 2024-12.
-
 - <a href="https://www.biorxiv.org/content/10.1101/2024.02.18.580171v1.abstract"><strong>SVarp: pangenome-based structural variant discovery</strong></a> <strong><em>Arda Söylev</em></strong>, Jana Ebler, Samarendra Pani, Tobias Rausch, Jan Korbel, Tobias Marschall. bioRxiv (2024): 2024-02.
 
 		
  <h4>Peer-Reviewed Journal Articles:</h4>
 
-- <a href="https://www.nature.com/articles/s41586-025-09290-7"><strong>SV-MeCa: an XGBoost-based meta-caller approach for structural variant calling from short-read data</strong></a> Rudel Christian Nkouamedjo Fankep, <strong><em>Arda Söylev</em></strong>, Anna-Lena Kobiela, Jochen Blom, Corinna Ernst, Susanne Motameny. BMC Bioinformatics 26 no.1 (2025): 218.
+- <a href="https://doi.org/10.1093/bioinformatics/btag406"><strong>gaftools: a toolkit for analyzing and manipulating pangenome alignments</strong></a> Samarendra Pani, Fawaz Dabbaghie, Tobias Marschall, <strong><em>Arda Söylev</em></strong>. Bioinformatics 42, no. 8 (2026): btag406.
+
+- <a href="https://doi.org/10.1186/s12859-025-06246-6"><strong>SV-MeCa: an XGBoost-based meta-caller approach for structural variant calling from short-read data</strong></a> Rudel Christian Nkouamedjo Fankep, <strong><em>Arda Söylev</em></strong>, Anna-Lena Kobiela, Jochen Blom, Corinna Ernst, Susanne Motameny. BMC Bioinformatics 26 no.1 (2025): 218.
 
 - <a href="https://www.nature.com/articles/s41586-025-09290-7"><strong>Structural variation in 1,019 diverse humans based on long-read sequencing</strong></a> Siegfried Schloissnig, Samarendra Pani, Jana Ebler, Carsten Hain, Vasiliki Tsapalou, <strong><em>Arda Söylev</em></strong>, Patrick Hüther, Hufsah Ashraf, Timofey Prodanov, Mila Asparuhova, Hugo Magalhães, Wolfram Höps, Jesus Emiliano Sotelo-Fonseca, Tomas Fitzgerald, Walter Santana-Garcia, Ricardo Moreira-Pinhal, Sarah Hunt, Francy J. Pérez-Llanos, Tassilo Erik Wollenweber, Sugirthan Sivalingam, Dagmar Wieczorek, Mario Cáceres, Christian Gilissen, Ewan Birney, Zhihao Ding, Jan Nygaard Jensen, Nikhil Podduturi, Jan Stutzki, Bernardo Rodriguez-Martin, Tobias Rausch, Tobias Marschall & Jan O. Korbel. Nature (2025): 1-11.
 
