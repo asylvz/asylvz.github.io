@@ -23,6 +23,10 @@ Inflammatory Effect (TÜBİTAK-1001, PI: Dr. Kivanc Bilecen)
 
 <h4>Unpublished preprints:</h4>
 
+- <a href="https://www.biorxiv.org/content/10.64898/2026.07.21.739710v1"><strong>HPRC2: A human pangenome reference with near-complete coverage of common genetic variation</strong></a> Julian K. Lucas, Prajna Hebbar, Wen-Wei Liao, Juan F. Macias-Velasco, Adam M. Novak, ..., <strong><em>Arda Söylev</em></strong>, ..., Karen H. Miga, Adam M. Phillippy, Ting Wang, Benedict Paten. bioRxiv (2026): 2026-07.
+
+- <a href="https://www.biorxiv.org/content/10.64898/2026.07.03.736256v1"><strong>Synteny-aware microbial pangenome graphs reveal blueprints of genomic variation</strong></a> Alexander Henoch, Metehan Sever, Sarah J. Tucker, Florian Trigodet, Iva Veseli, Tianyi Chang, James O. McInerney, <strong><em>Arda Söylev</em></strong>, Kelle C. Freel, Michael S. Rappé, A. Murat Eren. bioRxiv (2026): 2026-07.
+
 - <a href="https://www.biorxiv.org/content/10.1101/2024.02.18.580171v1.abstract"><strong>SVarp: pangenome-based structural variant discovery</strong></a> <strong><em>Arda Söylev</em></strong>, Jana Ebler, Samarendra Pani, Tobias Rausch, Jan Korbel, Tobias Marschall. bioRxiv (2024): 2024-02.
 
 		
